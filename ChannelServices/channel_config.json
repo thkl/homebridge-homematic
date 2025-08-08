@@ -118,6 +118,11 @@
 		},
 
 		{
+			"type": "HmIP-BROLL-2:SHUTTER_VIRTUAL_RECEIVER",
+			"service": "HomeMaticHomeKitBlindServiceIP"
+		},
+
+		{
 			"type": "HmIP-FROLL:SHUTTER_VIRTUAL_RECEIVER",
 			"service": "HomeMaticHomeKitBlindServiceIP"
 		},
