@@ -132,6 +132,7 @@ The following HMIP Devices should work:
 * HmIP-BSM
 * HmIP-BDT
 * HmIP-BROLL
+* HmIP-BROLL-2
 * HmIP-FROLL
 * HmIP-SWO-B
 * HmIP-SWO-PL
