@@ -135,7 +135,7 @@
 			"service": "HomeMaticHomeKitDimmerService"
 		},
 		{
-			"type": "HHmIPW-DRD3:DIMMER_VIRTUAL_RECEIVER",
+			"type": "HmIPW-DRD3:DIMMER_VIRTUAL_RECEIVER",
 			"service": "HomeMaticHomeKitDimmerService"
 		},		
 		{
